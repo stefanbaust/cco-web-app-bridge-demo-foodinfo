@@ -16,6 +16,10 @@
     {
       "edition": "CLOUD",
       "featurePack": "2602"
+    },
+    {
+      "edition": "CLOUD",
+      "featurePack": "2607"
     }
   ]
 }
