@@ -30,7 +30,7 @@
         <dependency>
             <groupId>dev.baust.cco.webapp.bridge</groupId>
             <artifactId>cco-web-app-bridge</artifactId>
-            <version>0.1.5</version>
+            <version>0.1.6</version>
         </dependency>
         <dependency>
             <groupId>com.sap.customercheckout.pos</groupId>
